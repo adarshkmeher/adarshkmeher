@@ -20,6 +20,5 @@ I take a messy real-world problem, talk to the people who have it, and ship a wo
 ### How I build
 
 I write specs and decisions first (ADRs, a glossary), then build with Claude Code and have Codex review every change before it lands.
-I published the agent setup I use for Flutter work: **[flutter-agents](https://github.com/adarshkmeher/flutter-agents)**.
 
 **Stack:** TypeScript · Dart / Flutter · Python · Supabase (Postgres) · Astro · Vercel · Chrome extensions
