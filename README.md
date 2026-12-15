@@ -10,9 +10,9 @@ I take a messy real-world problem, talk to the people who have it, and ship a wo
 
 | Project | What it does | Status |
 |---|---|---|
-| **[IIT KGP ERP Auto Login](https://erp.tryclarity.in)** | Chrome extension that signs students into the IIT KGP ERP in one click | Live on Chrome Web Store |
-| **[IIT KGP Feedback Autofill](https://feedback.tryclarity.in)** | Fills in the IIT KGP course feedback forms for you | Live |
-| **MahaPrasadam** | Flutter + Supabase app | Live on Play Store |
+| **[IIT KGP ERP Auto Login](https://github.com/adarshkmeher/erp-autologin)** | Chrome extension that signs students into the IIT KGP ERP in one click | [Live on Chrome Web Store](https://chromewebstore.google.com/detail/erp-auto-login/pgchpimfhjnpjmdpkpknedbceilhcblj) · [site](https://erp.tryclarity.in) |
+| **[IIT KGP Feedback Autofill](https://github.com/adarshkmeher/feedback-autofill)** | Fills in the IIT KGP course feedback forms for you | [Live on Chrome Web Store](https://chromewebstore.google.com/detail/erp-feedback-assistant/ggfckcenlodlehabafkodmgaalnlkhnb) |
+| **MahaPrasadam** | Flutter + Supabase app | [Live](https://mahaprasadam.in) |
 | **[CDC Monitor](https://github.com/adarshkmeher/cdc-monitor)** | Watches the campus placement noticeboard and sends Gmail alerts for new companies | Running |
 | **Toto Share** | Shared e-rickshaw rides on campus: matcher, 1,000-scenario simulation, rider and driver apps | Simulated, pilot next |
 | **Sunlight Cloth Store** | Online store for my family's clothing shop | Launching soon |
