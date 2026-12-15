@@ -6,6 +6,6 @@ EE @ IIT Kharagpur. I build small tools people actually use.
 - [MahaPrasadam](https://mahaprasadam.in): food-ordering app, Flutter + Supabase
 - Rail Prasadam: pre-booked prasadam meals for train passengers, delivered at the coach door
 - Ride: toto ride-sharing app for IIT Kharagpur students, Flutter + Supabase
-- [Sunlight Cloth Store](https://cloth-store-gray-six.vercel.app): website and store system for my family's clothing shop
+- [Sunlight Cloth Store](https://sunlightclothstore.in): website and store system for my family's clothing shop
 
 Looking for a summer 2027 internship. [adarshkmeher.in](https://adarshkmeher.in)
